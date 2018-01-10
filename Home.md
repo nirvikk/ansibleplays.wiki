@@ -8,7 +8,7 @@ I have added a few .yml files here.
 **gitnnewbranch.yml**
 
 Here I have written few codes to create new branch from given branch and push to the git repo URL. It does not use the hosts from the hostfile. It works in local machine provided the directory to pull the file s from repo.
-`ansible-playbook gitnewbranch.yml`
+> `ansible-playbook gitnewbranch.yml`
 
 **ping.yml**
 
